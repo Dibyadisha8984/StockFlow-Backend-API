@@ -1,0 +1,8 @@
+fastapi
+sqlalchemy
+pydantic>=2.7
+uvicorn
+psycopg[binary]
+python-multipart
+python-dotenv
+alembic
